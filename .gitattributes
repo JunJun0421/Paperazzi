@@ -1,1 +1,2 @@
-*.bat text eol=crlf
+# keep CRLF inside the repo too, so batch files work from "Download ZIP" as well
+*.bat -text
