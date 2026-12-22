@@ -1,0 +1,167 @@
+# 資工術語表：英文<TAB>台灣譯法<TAB>備註。比對不分大小寫，會自動比對複數 -s/-es。譯法含「／」的是多義詞，翻譯時依語境選一個。譯法寫成跟英文相同（或寫「原文」）的術語會保留英文不翻，例如 attention<TAB>原文。
+en	zh_tw	note
+algorithm	演算法	
+graph	圖	圖論；不是 graphics
+node	節點	
+edge	邊（圖論）／邊緣（邊緣運算、邊緣裝置、影像邊緣）	多義，依語境
+message passing	訊息傳遞	
+aggregation	聚合	
+feature vector	特徵向量	
+permutation-invariant	置換不變	
+heterophily	異質性	
+homophily	同質性	
+latency	延遲	
+tail latency	尾端延遲	
+throughput	吞吐量	
+bandwidth	頻寬	
+scheduling	排程	
+scheduler	排程器	
+cluster	叢集（運算叢集、伺服器叢集）／群、群集（分群的結果）	多義，依語境
+multi-tenant	多租戶	
+CUDA runtime	CUDA 執行環境	
+distributed system	分散式系統	
+fault tolerance	容錯	
+cache	快取	
+caching	快取	
+memory	記憶體（電腦硬體）／記憶（代理、模型或人的記憶，如 memory buffer、agent memory）	多義，依語境
+memory access pattern	記憶體存取模式	
+thread	執行緒（程式）／討論串（論壇、對話）；通訊協定 Thread 保留原文	多義，依語境
+server	伺服器	
+operating system	作業系統	
+virtual machine	虛擬機器	
+container	容器	
+compiler	編譯器	
+pipeline	管線	
+database	資料庫	
+query	查詢	
+index	索引（資料庫、搜尋）／指數（統計指標，如 diversity index）	多義，依語境
+dataset	資料集	
+data	資料	
+network	網路	
+packet	封包	
+router	路由器	
+protocol	協定（網路、通訊、密碼學）／規程（實驗或評估流程，如 evaluation protocol）	多義，依語境
+encryption	加密	
+vulnerability	漏洞（資安）／脆弱性（系統、族群或模型的脆弱程度）	多義，依語境
+software	軟體	
+hardware	硬體	
+interface	介面	
+object	物件（程式、物件偵測）／物體（真實世界的實體，如機器人抓取的物體）	多義，依語境
+module	模組	
+default	預設	
+framework	框架	
+benchmark	基準測試（評測用的資料集或測試）／基準（比較的參考對象或指標，如金融 benchmark）	多義，依語境
+baseline	基準方法	
+ablation study	消融實驗	
+state-of-the-art	最先進	
+neural network	神經網路	
+convolutional neural network	卷積神經網路	
+recurrent neural network	循環神經網路	
+graph neural network	圖神經網路	
+large language model	大型語言模型	
+attention	注意力（注意力機制）／關注（一般意義，如 gain attention）	多義，依語境
+self-attention	自注意力	
+encoder	編碼器	
+decoder	解碼器	
+embedding	嵌入	
+inference	推論	
+fine-tuning	微調	
+pre-training	預訓練	
+reinforcement learning	強化學習	
+supervised learning	監督式學習	
+unsupervised learning	非監督式學習	
+self-supervised learning	自監督學習	
+loss function	損失函數	
+gradient descent	梯度下降	
+overfitting	過擬合	
+regularization	正則化	
+batch normalization	批次正規化	
+hyperparameter	超參數	
+learning rate	學習率	
+batch size	批次大小	
+generalization	泛化	
+robustness	穩健性	
+accuracy	準確率（分類評估指標）／準確度、正確性（量測準確度、事實正確性）	多義，依語境
+precision	精確率（與 recall 並列的評估指標）／精度（數值精度、量測精度，如 FP16 precision）	多義，依語境
+recall	召回率（評估指標）／動詞 recall 依語意譯「回想、回顧」	多義，依語境
+computer vision	電腦視覺	
+natural language processing	自然語言處理	
+object detection	物件偵測	
+image segmentation	影像分割	
+standard deviation	標準差	
+empirical	實證（實證研究、實證結果）／經驗（統計：經驗分布、經驗風險）	多義，依語境
+paradigm	典範	
+token	詞元（語言模型）／代幣（區塊鏈）／權杖（身分驗證、存取權杖）	多義，依語境
+edge computing	邊緣運算	
+edge device	邊緣裝置	
+precision medicine	精準醫療	
+policy	策略（強化學習、決策）／政策（政府、機構政策）／原則（安全或使用原則）	多義，依語境
+agent	代理	AI agent 用「代理」，不用「智慧體」
+multi-agent	多代理	
+register	暫存器（硬體）／註冊、登記（動詞，如 register a user）	多義，依語境；不用「寄存器」
+byte	位元組	不用「字節」
+greedy	貪婪	不用「貪心」
+optimizer	最佳化器	不用「優化器」
+optimization	最佳化	不用「優化」
+interoperability	互通性	不用「互操作性」
+tokenizer	詞元化器	
+user	使用者	不用「用戶」
+Bloom filter	布隆過濾器	第一輪評審：曾誤譯為布林過濾器
+think-aloud	放聲思考	HCI 研究方法
+think aloud	放聲思考	HCI 研究方法
+game theory	賽局理論	
+game-theoretic	賽局理論的	
+Nash equilibrium	納許均衡	
+game	遊戲（電玩、娛樂、遊戲環境）／賽局（賽局理論中的 game，如 two-player game）	多義，依語境
+integrality gap	整數性間隙	
+affine	仿射	
+concave	凹	
+convex	凸	
+covariance	共變異數	
+divergence	散度（KL divergence 等）／分歧（意見或結果的差異）	多義，依語境
+signed distance field	有號距離場	
+signed distance function	有號距離函數	
+time of impact	碰撞時間	
+time-of-impact	碰撞時間	
+inverse dynamics	逆動力學	
+inverse kinematics	逆運動學	
+system identification	系統辨識	
+narrowphase	窄相	碰撞偵測
+broadphase	寬相	碰撞偵測
+reward hacking	獎勵駭取	
+reward hack	獎勵駭取	
+activation	活化（神經網路的 activation、activation pattern）／啟用（啟用設施、伺服器、帳號、功能或授權）	多義，依語境
+activation function	活化函數	
+reduction	歸約（演算法的問題歸約、平行運算的 reduce 運算）／降低、減少（數量下降）	多義，依語境
+harness	執行框架（包住模型或代理的外層程式；evaluation harness 譯評測框架）	不是「鉤子」
+seed	隨機種子（亂數）／種子（初始樣本或初始集合，如 seed set）	多義，依語境
+rank	秩（矩陣）／排名（排序名次）／rank（分散式訓練的行程編號，保留原文）	多義，依語境
+low-rank	低秩	
+handler	處理常式	
+port	埠（網路、硬體）／移植（把程式移植到其他平台）	多義，依語境
+frame	訊框（網路）／影格（影片）／座標系（機器人、物理，如 ground frame）／框架（軟體或概念框架）；動詞 frame 依語意譯，如「將…表述為」	多義，依語境
+collective communication	集體通訊	
+cyclic prefix	循環字首	
+join	連接（資料庫的 join 運算）／加入（一般動詞）	多義，依語境
+semi-join	半連接	
+cardinality	基數	
+instance-optimal	實例最佳	
+headline	主要（headline result、headline number 指主要結果）／標題（新聞標題）	多義，依語境
+pilot study	先導研究	
+pilot	先導（pilot study、pilot experiment）／駕駛員（航空）	多義，依語境
+functional correctness	功能正確性	
+kernel	核心（作業系統、GPU kernel）／核函數（機器學習、統計的 kernel function）	多義，依語境
+ownership	所有權	
+persistent	持久（persistent storage、persistent memory）	
+misconception	迷思概念	教育
+dependency	相依性（程式、統計）／相依套件（套件管理）	
+incentive	誘因	
+continuity	連續性	
+unilateral constraint	單邊約束	
+composite map	複合映射	
+caption	說明文字（圖表說明、影像描述）／字幕（影片）	多義，依語境
+reasoning effort	推理強度	
+reduction cell	縮減單元	神經架構搜尋（NAS）
+clustering	分群	
+transitive closure	遞移閉包	
+transitively closed	具遞移封閉性	
