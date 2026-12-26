@@ -7,7 +7,9 @@ Paperazzi 是一個**完全在本機執行**的英文資工論文翻譯工具，
 - **Paperazzi-9B 模型**：以 Qwen3.5-9B 為基礎，使用 LoRA 微調蒸餾出的資工論文專用翻譯模型，量化成 Q4_K_M（5.8 GB），用 llama.cpp 執行。
 - **網頁介面**：可以貼上文字翻譯，也可以上傳 PDF，產生**保留原排版**的中英對照 PDF。
 
-模型下載：[huggingface.co/junjun421/Paperazzi-9B-GGUF](https://huggingface.co/junjun421/Paperazzi-9B-GGUF)
+模型下載：[huggingface.co/junjun421/Paperazzi-9B-GGUF](https://huggingface.co/junjun421/Paperazzi-9B-GGUF)（目前版本 **v2.0**，2026-12-26）
+
+**v2.0 更新**：以 8,969 段資工論文重新訓練。和 v1.0 雙盲評比，兩位評審都偏好 v2.0（Claude 每段扣分 2.18 → 1.69，Codex 3.07 → 2.90），屬於小幅改善。詳見 [Hugging Face 模型頁](https://huggingface.co/junjun421/Paperazzi-9B-GGUF)。
 
 ## 功能
 
@@ -51,6 +53,8 @@ setup.bat
 3. 安裝 BabelDOC 0.8.2 到 `tools\babeldoc`。
 4. 從 Hugging Face 下載模型到 `models\`。
 
+**從 v1.0 更新到 v2.0**：刪除 `models\paperazzi-9b-Q4_K_M.gguf`，再執行一次 `setup.bat`，它只會重新下載模型。
+
 > 顯示卡驅動程式較舊、不支援 CUDA 13 的話，請把 `setup.bat` 裡的 `LLAMA_CUDA=13.5` 改成 `12.4` 再執行。
 
 ## 使用
@@ -76,7 +80,7 @@ attention = 原文
 - 一份約 6,000 個英文字的測試集約 43 秒翻完。
 - 9 頁的 PDF 約 1 分鐘。
 
-在保留的測試集上（訓練與調整都沒有用到）：
+v1.0 在保留的測試集上（訓練與調整都沒有用到）：
 - 兩位盲評評審都評為 0 個嚴重錯誤。
 - 數字、公式、引用的保留率 99.8%。
 - 術語表命中率 100%，大陸用語 0 個。
@@ -84,6 +88,7 @@ attention = 原文
 ## 已知限制
 
 - **一詞多義**：遇到一詞多義時可能選錯，例如資料投毒論文裡的「bank」被翻成「銀行」，這時請用額外術語指定。
+- **邏輯關係**：範圍、否定、比較這類邏輯偶爾會譯錯，重要段落建議對照原文。
 - **PDF 排版**：版面分析由 BabelDOC 處理。很密的段落或表格可能字體縮小，少數公式可能被拆散，這些是 BabelDOC 本身的限制。
 - **思考模式**：模型以不思考的方式訓練，伺服器預設關閉思考模式（`enable_thinking: false`）。
 
